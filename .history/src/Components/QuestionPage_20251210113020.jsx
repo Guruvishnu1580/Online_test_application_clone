@@ -1,0 +1,22 @@
+import React from 'react'
+
+const QuestionPage = () => {
+  return (
+    <div>
+        <h1>Question Page</h1>
+        <div>
+            <h3>Question No 1/20 :</h3>
+            <p>What is the capital of France?</p>
+            <input type="radio"  />
+            <label>Berlin</label><br/>
+            <input type="radio"  />
+            <label>Madrid</label><br/>  
+            <input type="radio"  />
+            <label>Paris</label><br/>
+            
+        </div>
+    </div>
+  )
+}
+
+export default QuestionPage

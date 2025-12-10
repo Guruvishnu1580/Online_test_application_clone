@@ -1,0 +1,284 @@
+/********************************
+  GLOBAL BASE STYLES
+*********************************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/********************************
+  MAIN LAYOUT
+*********************************/
+.AppLayout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/********************************
+  SIDEBAR
+*********************************/
+.SidebarMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding-top: 30px;
+  z-index: 100;
+}
+
+.SidebarMenu ul {
+  list-style: none;
+  padding: 0 16px;
+}
+
+.SidebarMenu li {
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.SidebarMenu li:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-left: 3px solid #3b82f6;
+}
+
+/********************************
+  MAIN CONTENT AREA
+*********************************/
+.MainContent {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/********************************
+  TOP BAR
+*********************************/
+.TopDiv {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 30px;
+}
+
+.TopDiv button {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #1e293b;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.TopDiv button:hover {
+  background: #f1f5f9;
+  border-color: #3b82f6;
+}
+
+/********************************
+  SUMMARY CARDS
+*********************************/
+.SummaryCards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 10px 30px;
+}
+
+.Card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 22px;
+  min-width: 240px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Card:hover {
+  transform: translateY(-4px);
+}
+
+.Card h3 {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 10px;
+}
+
+.Card p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+.Card p:last-child {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/********************************
+  USER MANAGEMENT PAGE
+*********************************/
+.user-management-wrapper {
+  width: 100%;
+  padding: 30px;
+}
+
+.user-management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.user-management-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.create-user-btn {
+  background: #22c55e;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.user-search-input {
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+}
+
+/********************************
+  TABLE STYLES
+*********************************/
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.user-table th {
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.user-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.user-table tr:hover {
+  background: #f8fafc;
+}
+
+/********************************
+  STATUS BADGES
+*********************************/
+.status-active {
+  background: rgba(34, 197, 94, 0.1);
+  color: #16a34a;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-inactive {
+  background: rgba(239, 68, 68, 0.1);
+  color: #dc2626;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/********************************
+  NOTIFICATION PAGE
+*********************************/
+.card-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5f9;
+}
+
+.notification-card-glass {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  padding: 25px 35px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+  width: 90%;
+}
+
+.notification-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #22c55e;
+}
+
+.notification-text {
+  color: #1e293b;
+}
+
+.notification-message strong {
+  color: #16a34a;
+}
+
+.checkmark-icon {
+  width: 40px;
+  height: 40px;
+}

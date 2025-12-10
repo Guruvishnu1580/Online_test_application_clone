@@ -1,0 +1,251 @@
+/*********************************
+  GLOBAL STYLES
+**********************************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #e5e7eb;
+}
+
+/*********************************
+  PAGE WRAPPER
+**********************************/
+.question-create-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 30px 20px;
+}
+
+/*********************************
+  MAIN CARD
+**********************************/
+.question-create-card {
+  width: 100%;
+  max-width: 900px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  padding: 30px 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+/*********************************
+  TITLE
+**********************************/
+.question-create-title {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 22px;
+  color: #f8fafc;
+}
+
+/*********************************
+  TOP BAR (SEARCH + FILTER)
+**********************************/
+.question-create-topbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.question-create-topbar input,
+.question-create-topbar select {
+  flex: 1;
+  padding: 12px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+/*********************************
+  QUESTION SECTION
+**********************************/
+.question-section {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.question-label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #cbd5f5;
+}
+
+.question-textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: none;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #1e293b;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 12px;
+}
+
+/*********************************
+  ADD OPTION BUTTON
+**********************************/
+.question-section > button {
+  margin-bottom: 10px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #1e293b;
+  background: transparent;
+  color: #cbd5f5;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.question-section > button:hover {
+  background: #020617;
+  color: #ffffff;
+  border-color: #3b82f6;
+}
+
+/*********************************
+  OPTIONS TABLE
+**********************************/
+.options-table-wrapper {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.options-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.options-table thead {
+  background: #020617;
+}
+
+.options-table th {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px;
+  text-align: left;
+  color: #e5e7eb;
+  border-bottom: 1px solid #1e293b;
+}
+
+.options-table td {
+  padding: 10px;
+  border-bottom: 1px solid #1e293b;
+}
+
+/*********************************
+  INPUTS INSIDE TABLE
+**********************************/
+.options-table input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: #e5e7eb;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+/*********************************
+  STATUS DROPDOWN
+**********************************/
+.status-select {
+  width: 100%;
+  padding: 10px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  color: #e5e7eb;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/*********************************
+  DELETE BUTTON
+**********************************/
+.delete-btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #ef4444;
+  color: #ffffff;
+}
+
+/*********************************
+  ACTION BUTTONS (BOTTOM)
+**********************************/
+.question-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.question-btn {
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.question-btn-primary {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.question-btn-secondary {
+  background: transparent;
+  border: 1px solid #1e293b;
+  color: #cbd5f5;
+}
+
+.question-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/*********************************
+  RESPONSIVE
+**********************************/
+@media (max-width: 600px) {
+  .question-create-topbar {
+    flex-direction: column;
+  }
+
+  .question-create-card {
+    padding: 20px;
+  }
+}

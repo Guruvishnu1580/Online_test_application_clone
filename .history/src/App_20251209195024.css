@@ -1,0 +1,32 @@
+.TopDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+}
+
+.TopDiv button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius:
+                    <p>126</p>
+                 </div>   
+            </div>
+            <div className='SidebarMenu'>
+                <ul>
+                    <li>User Management</li>
+                    <li>New Candidates</li>
+                    <li>Questions</li>
+                    <li>Results</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+  )
+}
+
+export default Dashboard */

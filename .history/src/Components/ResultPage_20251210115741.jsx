@@ -1,0 +1,16 @@
+import React from 'react'
+
+const ResultPage = () => {
+  return (
+    <div>
+        <div>
+            <h1>Test Results</h1>
+            <div>
+                <h3>Candidate Test</h3>
+            </div>
+        </div>
+    </div>
+  )
+}
+
+export default ResultPage

@@ -1,0 +1,49 @@
+import React from 'react'
+
+const Dashboard = () => {
+  return (
+    <div>
+        <div>
+            <div className='TopDiv'>
+                <button>Logout</button>
+                <button>Notifications</button>
+            </div>
+            <div className='SummaryCards'>
+                <div className='Card'>
+                    <h3>Active Candidates</h3>
+                    
+            </div>
+        </div>
+    </div>
+  )
+}
+
+export default Dashboard
+
+
+// Top navigation bar:  
+
+// Logout (Common for all the pages after the hr logins) 
+
+// Notifications icon (Common for all the pages after the hr logins) 
+
+// Summary cards: 
+
+  
+
+// Active Candidates 
+
+// Tests Completed 
+
+// Total Candidates 
+ 
+
+// Sidebar menu: 
+
+// User Management 
+
+// New Candidates 
+
+// Questions 
+
+// Results (All the results are stored here ) 

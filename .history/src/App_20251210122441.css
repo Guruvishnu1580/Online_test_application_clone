@@ -1,0 +1,139 @@
+/********************************
+  DASHBOARD BASE STYLES
+*********************************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #e5e7eb;
+}
+
+/********************************
+  TOP BAR
+*********************************/
+.TopDiv {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 30px;
+}
+
+.TopDiv button {
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: #e5e7eb;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.TopDiv button:hover {
+  background: #0f172a;
+  border-color: #3b82f6;
+}
+
+/********************************
+  SUMMARY CARDS
+*********************************/
+.SummaryCards {
+  display: flex;
+  gap: 20px;
+  padding: 10px 30px;
+}
+
+.Card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 18px;
+  padding: 22px;
+  min-width: 240px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+}
+
+.Card h3 {
+  font-size: 16px;
+  color: #cbd5f5;
+  margin-bottom: 10px;
+}
+
+.Card p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+.Card p:last-child {
+  font-size: 13px;
+  font-weight: 500;
+  color: #94a3b8;
+}
+
+/********************************
+  SIDEBAR MENU
+*********************************/
+.SidebarMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #020617;
+  border-right: 1px solid #1e293b;
+  padding-top: 30px;
+}
+
+.SidebarMenu ul {
+  list-style: none;
+  padding: 0 16px;
+}
+
+.SidebarMenu li {
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #cbd5f5;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.SidebarMenu li:hover {
+  background: #0f172a;
+  color: #ffffff;
+  border-left: 3px solid #3b82f6;
+}
+
+/********************************
+  RESPONSIVE
+*********************************/
+@media (max-width: 768px) {
+  .SidebarMenu {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 1px solid #1e293b;
+  }
+
+  .SummaryCards {
+    flex-direction: column;
+  }
+}
+
+
+/*  */

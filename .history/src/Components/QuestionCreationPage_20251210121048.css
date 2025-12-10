@@ -1,0 +1,154 @@
+/* QuestionCreationPage.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #e5e7eb;
+}
+
+/* Page Wrapper */
+.question-create-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 30px 20px;
+}
+
+/* Card */
+.question-create-card {
+  width: 100%;
+  max-width: 850px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 20px;
+  padding: 30px 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Title */
+.question-create-title {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #f8fafc;
+}
+
+/* Search & Filter Row */
+.question-create-topbar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.question-create-topbar input,
+.question-create-topbar select {
+  flex: 1;
+  padding: 12px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Section */
+.question-section {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.question-label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #cbd5f5;
+}
+
+/* Textarea */
+.question-textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: none;
+  padding: 14px;
+  border-radius: 14px;
+  border: 1px solid #1e293b;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 14px;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+/* Options Grid */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+/* Inputs */
+.question-input {
+  padding: 12px 14px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  color: #e5e7eb;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Correct Answer */
+.correct-answer {
+  margin-top: 16px;
+}
+
+/* Buttons */
+.question-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.question-btn {
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.question-btn-primary {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.question-btn-secondary {
+  background: transparent;
+  border: 1px solid #1e293b;
+  color: #cbd5f5;
+}
+
+.question-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+}

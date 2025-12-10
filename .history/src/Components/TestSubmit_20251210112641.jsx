@@ -1,0 +1,17 @@
+import React from 'react'
+
+const TestSubmit = () => {
+    let style = {
+
+    }
+  return (
+    <div>
+        <div>
+            <h1>Test Submitted Successfully  </h1>
+            <p>Thank you for completing the test. Your responses have been recorded.</p>
+        </div>
+    </div>
+  )
+}
+
+export default TestSubmit
